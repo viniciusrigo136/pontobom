@@ -19,6 +19,7 @@ export type Database = {
           created_at: string
           nonce: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           nonce: string
@@ -35,6 +36,7 @@ export type Database = {
           contador: number
           janela: string
         }
+        ComputedFields: never
         Insert: {
           chave: string
           contador?: number
@@ -56,6 +58,7 @@ export type Database = {
           nome: string
           telefone: string | null
         }
+        ComputedFields: never
         Insert: {
           cpf?: string | null
           created_at?: string
@@ -91,6 +94,7 @@ export type Database = {
           valor_restante: number
           valor_total: number
         }
+        ComputedFields: never
         Insert: {
           cliente_id?: string | null
           created_at?: string
@@ -151,6 +155,7 @@ export type Database = {
           telefone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           app_logo_url?: string | null
           app_subtitulo?: string | null
@@ -198,6 +203,7 @@ export type Database = {
           preco_venda: number
           quantidade: number
         }
+        ComputedFields: never
         Insert: {
           categoria?: string | null
           created_at?: string
@@ -231,6 +237,7 @@ export type Database = {
           tipo_servico: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           aprovado_bot?: boolean
           ativo?: boolean
@@ -259,7 +266,7 @@ export type Database = {
           created_at: string
           descricao_problema: string | null
           id: string
-          itens: Json
+          itens: NonNullable<Json>
           modelo_aparelho: string | null
           numero: number
           observacoes: string | null
@@ -267,12 +274,13 @@ export type Database = {
           validade: string | null
           valor_total: number
         }
+        ComputedFields: never
         Insert: {
           cliente_id?: string | null
           created_at?: string
           descricao_problema?: string | null
           id?: string
-          itens?: Json
+          itens?: NonNullable<Json>
           modelo_aparelho?: string | null
           numero?: number
           observacoes?: string | null
@@ -285,7 +293,7 @@ export type Database = {
           created_at?: string
           descricao_problema?: string | null
           id?: string
-          itens?: Json
+          itens?: NonNullable<Json>
           modelo_aparelho?: string | null
           numero?: number
           observacoes?: string | null
@@ -307,15 +315,15 @@ export type Database = {
         Row: {
           assinatura_cliente_imagem: string | null
           assinatura_cliente_nome: string | null
-          checklist: Json
+          checklist: NonNullable<Json>
           cliente_id: string | null
           created_at: string
           data_entrada: string
           data_saida_prevista: string | null
-          fotos: Json
+          fotos: NonNullable<Json>
           garantia_texto: string | null
           id: string
-          itens: Json
+          itens: NonNullable<Json>
           modelo_aparelho: string | null
           numero: number
           orcamento_origem_id: string | null
@@ -328,18 +336,19 @@ export type Database = {
           tipo_dispositivo: string
           valor_total: number
         }
+        ComputedFields: never
         Insert: {
           assinatura_cliente_imagem?: string | null
           assinatura_cliente_nome?: string | null
-          checklist?: Json
+          checklist?: NonNullable<Json>
           cliente_id?: string | null
           created_at?: string
           data_entrada?: string
           data_saida_prevista?: string | null
-          fotos?: Json
+          fotos?: NonNullable<Json>
           garantia_texto?: string | null
           id?: string
-          itens?: Json
+          itens?: NonNullable<Json>
           modelo_aparelho?: string | null
           numero?: number
           orcamento_origem_id?: string | null
@@ -355,15 +364,15 @@ export type Database = {
         Update: {
           assinatura_cliente_imagem?: string | null
           assinatura_cliente_nome?: string | null
-          checklist?: Json
+          checklist?: NonNullable<Json>
           cliente_id?: string | null
           created_at?: string
           data_entrada?: string
           data_saida_prevista?: string | null
-          fotos?: Json
+          fotos?: NonNullable<Json>
           garantia_texto?: string | null
           id?: string
-          itens?: Json
+          itens?: NonNullable<Json>
           modelo_aparelho?: string | null
           numero?: number
           orcamento_origem_id?: string | null
@@ -395,6 +404,7 @@ export type Database = {
           os_id: string
           token: string
         }
+        ComputedFields: never
         Insert: {
           ativo?: boolean
           created_at?: string
@@ -425,17 +435,18 @@ export type Database = {
         Row: {
           created_at: string
           editado_em: string | null
-          fotos: Json
+          fotos: NonNullable<Json>
           id: string
           observacao: string | null
           os_id: string
           publico: boolean
           status: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           editado_em?: string | null
-          fotos?: Json
+          fotos?: NonNullable<Json>
           id?: string
           observacao?: string | null
           os_id: string
@@ -445,7 +456,7 @@ export type Database = {
         Update: {
           created_at?: string
           editado_em?: string | null
-          fotos?: Json
+          fotos?: NonNullable<Json>
           id?: string
           observacao?: string | null
           os_id?: string
@@ -471,6 +482,7 @@ export type Database = {
           observacao: string | null
           valor: number
         }
+        ComputedFields: never
         Insert: {
           conta_id: string
           created_at?: string
@@ -509,6 +521,7 @@ export type Database = {
           printer_id: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           claimed_at?: string | null
           created_at?: string
@@ -548,6 +561,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -570,10 +584,11 @@ export type Database = {
           data_venda: string
           garantia_meses: number
           id: string
-          itens: Json
+          itens: NonNullable<Json>
           numero: number
           valor_total: number
         }
+        ComputedFields: never
         Insert: {
           aparelho_produto?: string | null
           cliente_id?: string | null
@@ -581,7 +596,7 @@ export type Database = {
           data_venda?: string
           garantia_meses?: number
           id?: string
-          itens?: Json
+          itens?: NonNullable<Json>
           numero?: number
           valor_total?: number
         }
@@ -592,7 +607,7 @@ export type Database = {
           data_venda?: string
           garantia_meses?: number
           id?: string
-          itens?: Json
+          itens?: NonNullable<Json>
           numero?: number
           valor_total?: number
         }
